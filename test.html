@@ -1,0 +1,2525 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pediatric Advocacy Alliance - Dominican University</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;700&family=Pinyon+Script&family=Kalam:wght@300;400;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ===== Base Styles ===== */
+        :root {
+            --hot-rose: #f25c8f;
+            --coral-pink: #ff97aa;
+            --blush-pink: #f9d1d9;
+            --baby-blue: #d1e0f6;
+            --pastel-yellow: #fcf5d9;
+            --soft-lavender: #e8e1ff;
+            --cream-bg: #fff8f2;
+            --cream: #fef9f0;
+            --light-cream: #fff1f7;
+            --soft-mint: #e6f0e4;
+            --soft-purple: #e6e0f4;
+            --white: #ffffff;
+            --dark-text: #2c2c2c;
+            --gray-text: #666666;
+            --light-text: #666666;
+            --light-gray: #f5f5f5;
+            --shadow-soft: 0 4px 20px rgba(0,0,0,0.08);
+            --shadow-medium: 0 8px 30px rgba(0,0,0,0.12);
+            --shadow-strong: 0 12px 40px rgba(0,0,0,0.15);
+            --shadow: 0 4px 12px rgba(0,0,0,0.05);
+            --photo-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-fast: all 0.2s ease;
+            --transition-medium: all 0.3s ease;
+            --transition-slow: all 0.5s ease;
+            --border-radius: 12px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream-bg);
+            color: var(--dark-text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .calligraphy {
+            font-family: 'Pinyon Script', cursive;
+            font-weight: 400;
+        }
+
+        .handwritten {
+            font-family: 'Kalam', cursive;
+            font-weight: 400;
+        }
+
+        .handwritten-script {
+            font-family: 'Dancing Script', cursive;
+            font-weight: 500;
+        }
+
+        /* ===== Header & Navigation (PAA1 Style) ===== */
+        header {
+            background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(254,249,240,0.95) 100%);
+            background-image: 
+                radial-gradient(circle at 20% 20%, rgba(249,209,217,0.1) 2px, transparent 2px),
+                radial-gradient(circle at 80% 40%, rgba(209,224,246,0.1) 2px, transparent 2px),
+                radial-gradient(circle at 40% 80%, rgba(230,240,228,0.1) 2px, transparent 2px);
+            background-size: 30px 30px, 25px 25px, 35px 35px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        header.scrolled {
+            background: rgba(255,255,255,0.98);
+            backdrop-filter: blur(15px);
+            box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+            padding: 8px 0;
+        }
+
+        header.scrolled .logo img {
+            height: 40px;
+        }
+
+        header.scrolled .logo h1 {
+            font-size: 1.3rem;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 30px;
+            transition: all 0.3s ease;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .logo:hover {
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        .logo:hover img {
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            transform: rotate(2deg);
+        }
+        
+        .logo img {
+            height: 55px;
+            width: 55px;
+            border-radius: 50%;
+            margin-right: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: 3px solid white;
+            transition: all 0.3s ease;
+            object-fit: cover;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            line-height: 1.2;
+        }
+
+        .pediatric-text,
+        .alliance-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--dark-text);
+            margin: 0;
+        }
+
+        .advocacy-script {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: var(--blush-pink);
+            margin: 0;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            align-items: center;
+        }
+        
+        nav ul li {
+            position: relative;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 8px 15px;
+            border-radius: 8px;
+            display: block;
+        }
+
+        /* Animated underline effect */
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 2px;
+            left: 50%;
+            background: linear-gradient(90deg, var(--blush-pink), var(--baby-blue));
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+            border-radius: 1px;
+        }
+
+        nav ul li a:hover:after {
+            width: 80%;
+        }
+
+        /* Soft highlighter hover background */
+        nav ul li a:hover {
+            background: linear-gradient(135deg, rgba(249,209,217,0.2), rgba(209,224,246,0.2));
+            color: var(--dark-text);
+            transform: translateY(-1px);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        /* Subtle sticker-like shadow for nav items */
+        nav ul li {
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.05));
+        }
+
+        nav ul li:hover {
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));
+        }
+        
+        .mobile-menu-toggle {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-menu-toggle:hover {
+            background: rgba(249,209,217,0.2);
+            transform: scale(1.1);
+        }
+
+        /* Scroll indicator shadow */
+        header:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.05), transparent);
+            pointer-events: none;
+        }
+
+        /* ===== Hero Section ===== */
+        .hero-section {
+            height: 100vh;
+            background: linear-gradient(135deg, rgba(242, 92, 143, 0.85), rgba(255, 151, 170, 0.75)), url(teampic.jpg);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-decoration {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 150px;
+            background: var(--white);
+            clip-path: polygon(0 100%, 100% 80%, 100% 100%);
+        }
+
+        .hero-content {
+            max-width: 800px;
+            color: var(--white);
+            z-index: 2;
+            position: relative;
+        }
+        
+        .hero-title {
+            font-size: 4.5rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            font-weight: 700;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            font-weight: 400;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .hero-btn {
+            display: inline-block;
+            padding: 18px 40px;
+            background: var(--white);
+            color: var(--hot-rose);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            box-shadow: var(--shadow-medium);
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .hero-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-strong);
+            background: var(--light-cream);
+        }
+
+        /* Category Buttons */
+        .category-section {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .category-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+            cursor: pointer;
+            text-decoration: none;
+            color: var(--dark-text);
+            border: 2px solid transparent;
+        }
+
+        .category-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-strong);
+            border-color: var(--coral-pink);
+        }
+
+        .category-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--soft-lavender), var(--coral-pink));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--white);
+            transition: var(--transition);
+        }
+
+        .category-card:hover .category-icon {
+            transform: scale(1.1);
+        }
+
+        .category-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--dark-text);
+        }
+
+      /* Featured Photos */
+.featured-section {
+  padding: 80px 0;
+  background: var(--light-cream);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title h2 {
+  font-size: 3rem;
+  color: var(--dark-text);
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  font-size: 1.2rem;
+  color: var(--gray-text);
+  font-weight: 400;
+}
+
+.photos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* NEW: card frame so images clip to rounded corners */
+.photo-card {
+  background: var(--white);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition);
+}
+
+/* Image fills the media slot */
+.photo-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;   /* crops nicely without distortion */
+  display: block;
+}
+
+/* Hover effect */
+.photo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-medium);
+}
+
+/* Remove old gradient boxes (or keep only as a fallback) */
+.photo-placeholder { 
+  display: none; 
+}
+
+.photo-caption {
+  padding: 20px;
+  text-align: center;
+}
+
+.photo-caption h4 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: var(--hot-rose);
+}
+
+.photo-caption p {
+  color: var(--gray-text);
+  font-size: 0.95rem;
+}
+
+        /* About Section */
+.about-section {
+  padding: 100px 0;
+  background: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-decoration {
+  position: absolute;
+  right: -200px;
+  top: 0;
+  width: 400px;
+  height: 100%;
+  background: linear-gradient(135deg, var(--soft-lavender), rgba(255, 151, 170, 0.1));
+  clip-path: polygon(30% 0%, 100% 0%, 70% 100%, 0% 100%);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* Image container (keeps your gradient as a fallback) */
+.about-image {
+  width: 100%;
+  height: 400px;
+  background: linear-gradient(135deg, var(--hot-rose), var(--coral-pink));
+  border-radius: var(--border-radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 1.2rem;
+  box-shadow: var(--shadow-medium);
+
+  /* new: make the image clip to rounded corners */
+  position: relative;
+  overflow: hidden;
+}
+
+/* new: real image fills the box nicely */
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+  color: var(--dark-text);
+}
+
+.about-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--gray-text);
+  margin-bottom: 20px;
+}
+
+.about-btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: var(--hot-rose);
+  color: var(--white);
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: var(--transition);
+  margin-top: 20px;
+}
+
+.about-btn:hover {
+  background: var(--coral-pink);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-medium);
+}
+
+/* Responsive: stack on smaller screens */
+@media (max-width: 900px) {
+  .about-content {zzz
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .about-image {
+    height: 320px;
+  }
+}
+        /* ===== Pillars Section (from PAA2) ===== */
+        .pillars-section {
+            padding: 80px 0;
+            background: var(--soft-mint);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .pillars-container {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-end;
+            height: 440px;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-bottom: 70px;
+        }
+        
+        .pillar {
+            width: 130px;
+            height: 330px;
+            background: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
+            border-radius: 18px 18px 0 0;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            transition: var(--transition-medium);
+            box-shadow: var(--shadow);
+        }
+        
+        .pillar:hover {
+            transform: translateY(-25px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .pillar-icon {
+            width: 70px;
+            height: 70px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            box-shadow: var(--shadow);
+            transition: var(--transition-medium);
+        }
+
+        .pillar-icon img {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+        }
+        
+        .pillar:hover .pillar-icon {
+            transform: scale(1.2);
+            background-color: var(--blush-pink);
+        }
+        
+        .pillar-title {
+            font-weight: 600;
+            margin-top: 15px;
+            color: var(--dark-text);
+            text-align: center;
+            transition: var(--transition-fast);
+        }
+        
+        .pillar:hover .pillar-title {
+            color: var(--blush-pink);
+        }
+        
+        .pillar-tooltip {
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            transform: translateX(-50%) translateY(-50px);
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            width: 250px;
+            text-align: center;
+            z-index: 20;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .pillar.active .pillar-tooltip {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .house-base {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 120px;
+            background: linear-gradient(to bottom, #dddddd, #c5c5c5);
+            z-index: 1;
+            box-shadow: 0 -5px 15px rgba(0,0,0,0.05);
+        }
+
+        /* ===== Leaders Section (from PAA2) ===== */
+        .leaders-section {
+            padding: 80px 0;
+            background: var(--cream);
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .book-container {
+            max-width: 900px;
+            height: 650px;
+            margin: 0 auto;
+            position: relative;
+            perspective: 2000px;
+        }
+        
+        .book {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            transform: rotateX(10deg);
+            transition: transform 0.5s ease;
+        }
+        
+        .page {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: white;
+            border-radius: 10px;
+            transform-origin: left center;
+            transform-style: preserve-3d;
+            transition: transform 1s cubic-bezier(0.645, 0.045, 0.355, 1);
+            box-shadow: var(--shadow);
+            padding: 3.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Scrapbook Page Patterns */
+        .page:nth-child(1) {
+            background-image: radial-gradient(circle at 20% 20%, #fff8dc 8px, transparent 8px),
+                              radial-gradient(circle at 80% 40%, #fff8dc 6px, transparent 6px),
+                              radial-gradient(circle at 40% 80%, #fff8dc 7px, transparent 7px);
+            background-size: 40px 40px, 35px 35px, 45px 45px;
+            background-color: #fef9f0;
+        }
+
+        .page:nth-child(2) {
+            background-image: repeating-linear-gradient(
+                0deg,
+                #f9d1d9,
+                #f9d1d9 8px,
+                #d1e0f6 8px,
+                #d1e0f6 16px,
+                #ffffff 16px,
+                #ffffff 24px
+            );
+        }
+
+        .page:nth-child(3) {
+            background-image: 
+                repeating-linear-gradient(0deg, #e6e0f4, #e6e0f4 12px, transparent 12px, transparent 24px),
+                repeating-linear-gradient(90deg, #e6e0f4, #e6e0f4 12px, transparent 12px, transparent 24px);
+            background-color: white;
+        }
+
+        .page:nth-child(4) {
+            background-image: 
+                radial-gradient(circle at 15% 25%, #e6f0e4 4px, transparent 4px),
+                radial-gradient(circle at 45% 15%, #f9d1d9 3px, transparent 3px),
+                radial-gradient(circle at 75% 35%, #e6e0f4 4px, transparent 4px),
+                radial-gradient(circle at 25% 65%, #d1e0f6 3px, transparent 3px),
+                radial-gradient(circle at 85% 75%, #fcf5d9 4px, transparent 4px);
+            background-size: 50px 50px, 45px 45px, 55px 55px, 40px 40px, 48px 48px;
+            background-color: #f8f8f8;
+        }
+
+        .page:nth-child(5) {
+            background-image: 
+                linear-gradient(#d1e0f6 1px, transparent 1px),
+                linear-gradient(90deg, #d1e0f6 1px, transparent 1px);
+            background-size: 20px 20px;
+            background-color: white;
+        }
+
+        .page:nth-child(6) {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill='%23f9d1d9' fill-opacity='0.3'%3E%3Cpath d='M20 20c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10zm10 0c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10z'/%3E%3C/g%3E%3C/svg%3E");
+            background-color: #fefefe;
+        }
+
+        .page:nth-child(7) {
+            background-image: 
+                linear-gradient(45deg, #fcf5d9 25%, transparent 25%),
+                linear-gradient(-45deg, #e6f0e4 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, #f9d1d9 75%),
+                linear-gradient(-45deg, transparent 75%, #e6e0f4 75%);
+            background-size: 30px 30px;
+            background-position: 0 0, 0 15px, 15px -15px, -15px 0px;
+            background-color: white;
+        }
+
+        .page:nth-child(8) {
+            background-image: 
+                radial-gradient(circle at 50% 50%, #fff8dc 12px, transparent 12px),
+                radial-gradient(circle at 25% 25%, #ff97aa 8px, transparent 8px),
+                radial-gradient(circle at 75% 75%, #fff8dc 10px, transparent 10px);
+            background-size: 60px 60px, 45px 45px, 55px 55px;
+            background-color: #fef9f0;
+        }
+
+        .page:nth-child(9) {
+            background-image: 
+                radial-gradient(ellipse at top, #e6f0e4 0%, transparent 70%),
+                radial-gradient(ellipse at bottom, #d1e0f6 0%, transparent 70%),
+                linear-gradient(45deg, transparent 40%, rgba(230, 240, 228, 0.3) 50%, transparent 60%);
+            background-color: white;
+        }
+
+        .page:nth-child(10) {
+            background-image: 
+                radial-gradient(ellipse at top, #e6f0e4 0%, transparent 70%),
+                radial-gradient(ellipse at bottom, #d1e0f6 0%, transparent 70%),
+                linear-gradient(45deg, transparent 40%, rgba(230, 240, 228, 0.3) 50%, transparent 60%);
+            background-color: white;
+        }
+
+        .page:nth-child(11) {
+            background-image: 
+                radial-gradient(ellipse 60px 40px at 20% 30%, #d1e0f6 40%, transparent 40%),
+                radial-gradient(ellipse 80px 50px at 70% 20%, #ffffff 40%, transparent 40%),
+                radial-gradient(ellipse 100px 60px at 40% 70%, #d1e0f6 40%, transparent 40%);
+            background-color: #f0f8ff;
+        }
+
+        .page:nth-child(12) {
+            background-image: 
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='%23f9d1d9' fill-opacity='0.2'%3E%3Cpath d='M10 10l5 0 0 5-5 0z'/%3E%3Cpath d='M45 15l3 0 0 3-3 0z'/%3E%3Cpath d='M20 35l4 0 0 4-4 0z'/%3E%3Cpath d='M50 45l2 0 0 2-2 0z'/%3E%3C/g%3E%3C/svg%3E");
+            background-color: white;
+        }
+        
+        .page-content {
+            max-width: 500px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 100%;
+        }
+        
+        .leader-polaroid {
+            width: 340px;
+            height: 400px;
+            background-color: white;
+            border: 18px solid white;
+            box-shadow: var(--shadow);
+            position: relative;
+            transform: rotate(-3deg);
+            margin-bottom: 2.5rem;
+            transition: var(--transition-medium);
+        }
+        
+        .leader-polaroid:hover {
+            transform: rotate(2deg) translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .leader-photo {
+            width: 100%;
+            height: 100%;
+            background-color: #f5f5f5;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .leader-name-container {
+            position: relative;
+            width: 100%;
+            height: 70px;
+            margin-bottom: 1.8rem;
+        }
+        
+        .leader-name {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2rem;
+            color: var(--blush-pink);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            opacity: 0;
+            transition: all 0.5s ease;
+        }
+        
+        .leader-name.show {
+            opacity: 1;
+        }
+        
+        .leader-title {
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--dark-text);
+            text-align: center;
+        }
+        
+        .leader-fact-container {
+            background-color: var(--pastel-yellow);
+            padding: 1.8rem;
+            border-radius: 12px;
+            transform: rotate(2deg);
+            margin-bottom: 1rem;
+            max-width: 390px;
+            position: relative;
+            box-shadow: var(--shadow);
+            transition: var(--transition-medium);
+        }
+        
+        .leader-fact-container:hover {
+            transform: rotate(-1deg) translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+        
+        .leader-fact {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        
+        .book-nav {
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+        
+        .book-btn {
+            padding: 1rem 2.5rem;
+            background-color: var(--blush-pink);
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition-medium);
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: white;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .book-btn:hover {
+            background-color: var(--baby-blue);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        /* Values Row */
+        .values-section {
+            padding: 60px 0;
+            background: var(--cream-bg);
+        }
+
+        .values-row {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .value-item {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--hot-rose);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.8;
+            transition: var(--transition);
+        }
+
+        .value-item:hover {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, var(--hot-rose), var(--coral-pink));
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-decoration {
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+
+        .cta-decoration:nth-child(2) {
+            bottom: -150px;
+            left: -150px;
+            top: auto;
+            right: auto;
+            width: 400px;
+            height: 400px;
+        }
+        
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            color: var(--white);
+        }
+        
+        .cta-text {
+            font-size: 2.5rem;
+            margin-bottom: 3.5rem;
+            line-height: 1.4;
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .cta-btn {
+            padding: 18px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--hot-rose);
+            background: var(--white);
+            box-shadow: var(--shadow-medium);
+            transition: var(--transition);
+            border: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .cta-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-strong);
+            background: var(--light-cream);
+        }
+
+        /* Footer Preview */
+        .footer-preview {
+            padding: 80px 0;
+            background: var(--white);
+            text-align: center;
+            position: relative;
+        }
+
+        .footer-decoration {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(135deg, rgba(242, 92, 143, 0.05), rgba(255, 151, 170, 0.05));
+            clip-path: polygon(0 0, 100% 0, 90% 100%, 10% 100%);
+        }
+
+        .join-banner {
+            background: linear-gradient(135deg, var(--soft-lavender), rgba(255, 151, 170, 0.1));
+            padding: 60px 40px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .join-banner h3 {
+            font-size: 2.5rem;
+            color: var(--dark-text);
+            margin-bottom: 20px;
+        }
+
+        .join-banner p {
+            font-size: 1.2rem;
+            color: var(--gray-text);
+            margin-bottom: 30px;
+        }
+
+        .join-btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: var(--hot-rose);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .join-btn:hover {
+            background: var(--coral-pink);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        /* With Love PAA Section */
+        .love-message-section {
+            padding: 60px 0;
+            background: linear-gradient(135deg, rgba(249, 209, 217, 0.1), rgba(209, 224, 246, 0.1));
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .love-message-container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .love-message {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            color: var(--hot-rose);
+            font-weight: 600;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: relative;
+            display: inline-block;
+        }
+
+        .love-message::before {
+            content: '♡';
+            position: absolute;
+            top: -20px;
+            left: -60px;
+            font-size: 2rem;
+            color: var(--coral-pink);
+            opacity: 0.6;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .love-message::after {
+            content: '♡';
+            position: absolute;
+            bottom: -20px;
+            right: -60px;
+            font-size: 1.5rem;
+            color: var(--blush-pink);
+            opacity: 0.7;
+            animation: float 3s ease-in-out infinite 1.5s;
+        }
+
+        .love-subtitle {
+            font-family: 'Kalam', cursive;
+            font-size: 1.2rem;
+            color: var(--gray-text);
+            font-style: italic;
+        }
+
+        /* Floating hearts decoration */
+        .floating-hearts {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .floating-heart {
+            position: absolute;
+            font-size: 1.5rem;
+            color: var(--coral-pink);
+            opacity: 0.3;
+            animation: floatHeart 8s linear infinite;
+        }
+
+        .floating-heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .floating-heart:nth-child(2) { left: 20%; animation-delay: 2s; }
+        .floating-heart:nth-child(3) { left: 30%; animation-delay: 4s; }
+        .floating-heart:nth-child(4) { left: 70%; animation-delay: 1s; }
+        .floating-heart:nth-child(5) { left: 80%; animation-delay: 3s; }
+        .floating-heart:nth-child(6) { left: 90%; animation-delay: 5s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-10px) scale(1.1); }
+        }
+
+        /* Build a Member Game Modal */
+        .build-member-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .build-member-modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .build-member-content {
+            background: linear-gradient(135deg, #fff8f2, #ffffff);
+            border-radius: 20px;
+            width: 90%;
+            max-width: 900px;
+            height: 80vh;
+            max-height: 700px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .build-member-header {
+            background: linear-gradient(135deg, var(--hot-rose), var(--coral-pink));
+            color: white;
+            padding: 20px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .build-member-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .build-member-subtitle {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        .close-modal {
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+
+        .close-modal:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.1);
+        }
+
+        .build-member-body {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        .character-preview {
+            flex: 1;
+            background: linear-gradient(135deg, var(--soft-lavender), var(--light-cream));
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            position: relative;
+        }
+
+        .character-display {
+            width: 200px;
+            height: 300px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .character-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: var(--blush-pink);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            position: relative;
+        }
+
+        .character-hair {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2.5rem;
+        }
+
+        .character-outfit {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .character-accessory {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 1.5rem;
+        }
+
+        .character-name-display {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.5rem;
+            color: var(--dark-text);
+            margin-top: 10px;
+        }
+
+        .customization-panel {
+            flex: 1;
+            background: white;
+            padding: 30px;
+            overflow-y: auto;
+        }
+
+        .customization-section {
+            margin-bottom: 30px;
+        }
+
+        .customization-label {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--dark-text);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .option-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .option-btn {
+            width: 60px;
+            height: 60px;
+            border: 3px solid transparent;
+            border-radius: 10px;
+            background: var(--light-cream);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        .option-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .option-btn.selected {
+            border-color: var(--hot-rose);
+            background: rgba(242, 92, 143, 0.1);
+            transform: scale(1.1);
+        }
+
+        .name-input-section {
+            margin-top: 20px;
+        }
+
+        .name-input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid var(--blush-pink);
+            border-radius: 25px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.2s ease;
+        }
+
+        .name-input:focus {
+            border-color: var(--hot-rose);
+            box-shadow: 0 0 10px rgba(242, 92, 143, 0.2);
+        }
+
+        .save-character-btn {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, var(--hot-rose), var(--coral-pink));
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: all 0.2s ease;
+        }
+
+        .save-character-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(242, 92, 143, 0.3);
+        }
+
+        .game-trigger-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--hot-rose), var(--coral-pink));
+            border: none;
+            border-radius: 50%;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(242, 92, 143, 0.4);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .game-trigger-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(242, 92, 143, 0.6);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .build-member-content {
+                width: 95%;
+                height: 85vh;
+            }
+
+            .build-member-body {
+                flex-direction: column;
+            }
+
+            .character-preview {
+                flex: none;
+                height: 200px;
+                padding: 20px;
+            }
+
+            .character-display {
+                width: 150px;
+                height: 180px;
+                margin-bottom: 10px;
+            }
+
+            .character-avatar {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+            }
+
+            .character-outfit {
+                font-size: 2rem;
+            }
+
+            .customization-panel {
+                padding: 20px;
+            }
+
+            .option-grid {
+                grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+            }
+
+            .option-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 1.2rem;
+            }
+
+            .game-trigger-btn {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 1.2rem;
+            }
+        }
+        footer {
+            background-color: var(--dark-text);
+            padding: 60px 0 30px;
+            text-align: center;
+            color: var(--white);
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .footer-logo {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            margin-bottom: 1.5rem;
+            border: 3px solid var(--hot-rose);
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+        }
+        
+        .footer-logo:hover {
+            transform: scale(1.1);
+            box-shadow: var(--shadow-medium);
+            border-color: var(--coral-pink);
+        }
+        
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .footer-link {
+            color: var(--white);
+            text-decoration: none;
+            transition: var(--transition);
+            position: relative;
+            font-weight: 500;
+            padding: 0.3rem 0.5rem;
+        }
+        
+        .footer-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--hot-rose);
+            transition: width 0.4s ease;
+        }
+        
+        .footer-link:hover {
+            color: var(--hot-rose);
+        }
+        
+        .footer-link:hover::after {
+            width: 100%;
+        }
+        
+        .copyright {
+            font-size: 0.95rem;
+            color: #aaa;
+            position: relative;
+            display: inline-block;
+            padding: 0.5rem 1rem;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 3.5rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .about-decoration {
+                display: none;
+            }
+
+            .pillars-container {
+                height: 300px;
+            }
+            
+            .pillar {
+                width: 100px;
+                height: 250px;
+            }
+            
+            .pillar-icon {
+                width: 50px;
+                height: 50px;
+                margin-top: 25px;
+            }
+            
+            .book-container {
+                height: 550px;
+            }
+            
+            .leader-polaroid {
+                width: 280px;
+                height: 340px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 10px 20px;
+            }
+            
+            .mobile-menu-toggle {
+                display: block;
+            }
+            
+            nav {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 80%;
+                height: calc(100vh - 80px);
+                background-color: var(--white);
+                box-shadow: var(--shadow-medium);
+                transition: var(--transition-medium);
+                z-index: 1000;
+                padding: 20px;
+            }
+            
+            nav.active {
+                left: 0;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            nav ul li {
+                margin: 0;
+            }
+            
+            .hero-title {
+                font-size: 3rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .category-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 20px;
+            }
+            
+            .photos-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .values-row {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .cta-text {
+                font-size: 1.7rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .cta-btn {
+                width: 100%;
+                max-width: 300px;
+            }
+
+            .pillars-container {
+                flex-direction: column;
+                height: auto;
+                align-items: center;
+                padding-bottom: 40px;
+            }
+            
+            .pillar {
+                margin-bottom: 40px;
+                width: 130px;
+                height: 280px;
+            }
+            
+            .leader-polaroid {
+                width: 250px;
+                height: 300px;
+            }
+            
+            .leader-name {
+                font-size: 1.8rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .category-card {
+                padding: 30px 15px;
+            }
+            
+            .category-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+            }
+            
+            .cta-text {
+                font-size: 1.5rem;
+            }
+            
+            .footer-links {
+                gap: 1rem;
+            }
+
+            .leader-polaroid {
+                width: 220px;
+                height: 270px;
+            }
+            
+            .leader-name {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Navigation (PAA1 Style) -->
+    <header id="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=60&h=60&fit=crop&crop=center" alt="PAA Logo">
+                <div class="logo-text">
+                    <span class="pediatric-text">Pediatric</span>
+                    <span class="advocacy-script">Advocacy</span>
+                    <span class="alliance-text">Alliance</span>
+                </div>
+            </div>
+
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="calendar.html">Events</a></li>
+                    <li><a href="cbl hub.html">Programs</a></li>
+                    <li><a href="partnership.html">Partnerships</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-decoration"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">The Pediatric Advocacy Alliance</h1>
+                <p class="hero-subtitle">Students uniting to uplift children and champion care through education, advocacy, and community service at Dominican University.</p>
+                <a href="volunteer.html" class="hero-btn">Join the Movement</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Buttons Row -->
+    <section class="category-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Explore PAA</h2>
+                <p class="section-subtitle">Discover the many ways to get involved and make a difference</p>
+            </div>
+            <div class="category-grid">
+                <a href="cbl hub.html" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="category-title">Programs</h3>
+                </a>
+                <a href="volunteer.html" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="category-title">Volunteer</h3>
+                </a>
+                <a href="calendar.html" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3 class="category-title">Events</h3>
+                </a>
+                <a href="donate.html" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="category-title">Donate</h3>
+                </a>
+                <a href="about.html" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="category-title">Meet the Board</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+   <!-- Featured Photos Section -->
+<section class="featured-section">
+  <div class="container">
+    <div class="section-title">
+      <h2>Moments That Matter</h2>
+      <p class="section-subtitle">Capturing our impact in the community</p>
+    </div>
+
+    <div class="photos-grid">
+      <div class="photo-card">
+        <img src="pediatric-advocacy-day.jpg" alt="Pediatric Advocacy Day" loading="lazy">
+        <div class="photo-caption">
+          <h4>Advocacy in Action</h4>
+          <p>Students leading change for children's health rights</p>
+        </div>
+      </div>
+
+      <div class="photo-card">
+        <img src="spring-wellness-workshop.jpg" alt="Spring Wellness Workshop" loading="lazy">
+        <div class="photo-caption">
+          <h4>Community Education</h4>
+          <p>Teaching families about pediatric health resources</p>
+        </div>
+      </div>
+
+      <div class="photo-card">
+        <img src="hospital-volunteer-event.jpg" alt="Hospital Volunteer Event" loading="lazy">
+        <div class="photo-caption">
+          <h4>Hands-On Service</h4>
+          <p>Supporting young patients and their families</p>
+        </div>
+      </div>
+
+      <div class="photo-card">
+        <img src="leadership-training.jpg" alt="Leadership Training" loading="lazy">
+        <div class="photo-caption">
+          <h4>Building Leaders</h4>
+          <p>Developing the next generation of advocates</p>
+        </div>
+      </div>
+
+      <div class="photo-card">
+        <img src="bundles-of-joy-drive.jpg" alt="Bundles of Joy Drive" loading="lazy">
+        <div class="photo-caption">
+          <h4>Community Care</h4>
+          <p>Collecting essential items for families in need</p>
+        </div>
+      </div>
+
+      <div class="photo-card">
+        <img src="campus-health-fair.jpg" alt="Campus Health Fair" loading="lazy">
+        <div class="photo-caption">
+          <h4>Health Promotion</h4>
+          <p>Bringing wellness resources to our university community</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+   <!-- About Section -->
+<section class="about-section" id="about">
+  <div class="about-decoration" aria-hidden="true"></div>
+  <div class="container">
+    <div class="about-content">
+      <div class="about-image">
+        <img
+          src="team-paa.jpg"
+          alt="PAA team at an event"
+          loading="lazy"
+          decoding="async"
+          width="1200"
+          height="800"
+        />
+      </div>
+
+      <div class="about-text">
+        <h2>What We Stand For</h2>
+        <p>
+          The Pediatric Advocacy Alliance (PAA) is a student-led organization at Dominican
+          University dedicated to advancing the health, rights, and well-being of children—especially
+          those in underserved communities.
+        </p>
+        <p>
+          Our mission is to promote pediatric equity through advocacy, education, and service.
+          We empower students to take action on the issues affecting children and families by creating
+          meaningful volunteer opportunities, raising awareness of systemic disparities, and
+          collaborating with partners across healthcare, education, and social services.
+        </p>
+        <a href="about.html" class="about-btn">Learn More About PAA</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Pillars Section (from PAA2) -->
+    <section class="pillars-section">
+        <div class="house-base"></div>
+        <div class="container">
+            <div class="section-title">
+                <h2>Our <span class="calligraphy">Pillars</span></h2>
+                <p>The core values that guide everything we do.</p>
+            </div>
+            <div class="pillars-container">
+                <div class="pillar" id="pillar1">
+                    <div class="pillar-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="pillar-title">Advocacy</h3>
+                    <div class="pillar-tooltip">Speaking up for the health, rights, and well-being of children, especially those in underserved communities.</div>
+                </div>
+                <div class="pillar" id="pillar2">
+                    <div class="pillar-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="pillar-title">Education</h3>
+                    <div class="pillar-tooltip">Providing resources, training, and information to families, caregivers, and future change-makers and healthcare professionals.</div>
+                </div>
+                <div class="pillar" id="pillar3">
+                    <div class="pillar-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="pillar-title">Outreach</h3>
+                    <div class="pillar-tooltip">Engaging directly with communities through events, workshops, volunteering, and partnerships.</div>
+                </div>
+                <div class="pillar" id="pillar4">
+                    <div class="pillar-icon">
+                        <i class="fas fa-fist-raised"></i>
+                    </div>
+                    <h3 class="pillar-title">Empowerment</h3>
+                    <div class="pillar-tooltip">Equipping students, children and families with the knowledge and tools to create positive, lasting change for children's health and rights.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leaders Section (from PAA2) -->
+    <section class="leaders-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Meet Our <span class="calligraphy">Leaders</span></h2>
+                <p>The passionate individuals behind our mission.</p>
+            </div>
+            <div class="book-container">
+                <div class="book" id="leaderBook">
+                    <!-- Pages will be added by JavaScript -->
+                </div>
+            </div>
+            <div class="book-nav">
+                <button class="book-btn" id="prevBtn">Previous Page</button>
+                <button class="book-btn" id="nextBtn">Next Page</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Row -->
+    <section class="values-section">
+        <div class="container">
+            <div class="values-row">
+                <div class="value-item">Advocate</div>
+                <div class="value-item">Educate</div>
+                <div class="value-item">Serve</div>
+                <div class="value-item">Lead</div>
+                <div class="value-item">Unite</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-decoration"></div>
+        <div class="cta-decoration"></div>
+        <div class="container">
+            <div class="cta-content">
+                <p class="cta-text">You don't need to be perfect. You don't need to have it all figured out. You just have to care.</p>
+                <div class="cta-buttons">
+                    <a href="volunteer.html" class="cta-btn">Volunteer With PAA</a>
+                    <a href="membership.html" class="cta-btn">Become a Member</a>
+                    <a href="partnership.html" class="cta-btn">Partner With Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Preview / Join Banner -->
+    <section class="footer-preview">
+        <div class="footer-decoration"></div>
+        <div class="container">
+            <div class="join-banner">
+                <h3>Ready to Make a Difference?</h3>
+                <p>Join PAA and be part of a community that champions children's health and rights</p>
+                <a href="join.html" class="join-btn">Get Started Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Build a Member Game Modal -->
+    <div class="build-member-modal" id="buildMemberModal">
+        <div class="build-member-content">
+            <div class="build-member-header">
+                <div>
+                    <h2 class="build-member-title">Build Your PAA Member</h2>
+                    <p class="build-member-subtitle">Create your perfect advocate!</p>
+                </div>
+                <button class="close-modal" onclick="closeBuildMemberGame()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="build-member-body">
+                <div class="character-preview">
+                    <div class="character-display" id="characterDisplay">
+                        <div class="character-avatar" id="characterAvatar">
+                            <div class="character-hair" id="characterHair">💇‍♀️</div>
+                            😊
+                        </div>
+                        <div class="character-outfit" id="characterOutfit">👚</div>
+                        <div class="character-accessory" id="characterAccessory">🎀</div>
+                    </div>
+                    <div class="character-name-display" id="characterNameDisplay">My PAA Member</div>
+                </div>
+                <div class="customization-panel">
+                    <div class="customization-section">
+                        <label class="customization-label">Hair Style</label>
+                        <div class="option-grid">
+                            <button class="option-btn selected" onclick="selectHair('💇‍♀️')">💇‍♀️</button>
+                            <button class="option-btn" onclick="selectHair('👩‍🦱')">👩‍🦱</button>
+                            <button class="option-btn" onclick="selectHair('👩‍🦳')">👩‍🦳</button>
+                            <button class="option-btn" onclick="selectHair('👱‍♀️')">👱‍♀️</button>
+                            <button class="option-btn" onclick="selectHair('🧕')">🧕</button>
+                            <button class="option-btn" onclick="selectHair('👩‍🦲')">👩‍🦲</button>
+                        </div>
+                    </div>
+
+                    <div class="customization-section">
+                        <label class="customization-label">Outfit</label>
+                        <div class="option-grid">
+                            <button class="option-btn selected" onclick="selectOutfit('👚')">👚</button>
+                            <button class="option-btn" onclick="selectOutfit('👗')">👗</button>
+                            <button class="option-btn" onclick="selectOutfit('🦄')">🦄</button>
+                            <button class="option-btn" onclick="selectOutfit('🌸')">🌸</button>
+                            <button class="option-btn" onclick="selectOutfit('💼')">💼</button>
+                            <button class="option-btn" onclick="selectOutfit('🥼')">🥼</button>
+                        </div>
+                    </div>
+
+                    <div class="customization-section">
+                        <label class="customization-label">Accessories</label>
+                        <div class="option-grid">
+                            <button class="option-btn selected" onclick="selectAccessory('🎀')">🎀</button>
+                            <button class="option-btn" onclick="selectAccessory('💎')">💎</button>
+                            <button class="option-btn" onclick="selectAccessory('🌟')">🌟</button>
+                            <button class="option-btn" onclick="selectAccessory('💖')">💖</button>
+                            <button class="option-btn" onclick="selectAccessory('🦋')">🦋</button>
+                            <button class="option-btn" onclick="selectAccessory('🌺')">🌺</button>
+                        </div>
+                    </div>
+
+                    <div class="customization-section">
+                        <label class="customization-label">Member Name</label>
+                        <div class="name-input-section">
+                            <input type="text" class="name-input" id="memberNameInput" placeholder="Enter your member's name..." maxlength="20" oninput="updateCharacterName()">
+                        </div>
+                    </div>
+
+                    <button class="save-character-btn" onclick="saveCharacter()">
+                        💖 Save My PAA Member 💖
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Trigger Button -->
+    <button class="game-trigger-btn" onclick="openBuildMemberGame()" title="Build Your PAA Member!">
+        <i class="fas fa-user-plus"></i>
+    </button>
+
+    <!-- With Love PAA Section -->
+    <section class="love-message-section">
+        <div class="floating-hearts">
+            <div class="floating-heart">♡</div>
+            <div class="floating-heart">♡</div>
+            <div class="floating-heart">♡</div>
+            <div class="floating-heart">♡</div>
+            <div class="floating-heart">♡</div>
+            <div class="floating-heart">♡</div>
+        </div>
+        <div class="container">
+            <div class="love-message-container">
+                <div class="love-message">With love, PAA</div>
+                <p class="love-subtitle">Thank you for believing in our mission</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=80&h=80&fit=crop&crop=center" alt="PAA Logo" class="footer-logo">
+            <div class="footer-links">
+                <a href="index.html" class="footer-link">Home</a>
+                <a href="about.html" class="footer-link">About Us</a>
+                <a href="volunteer.html" class="footer-link">Volunteer</a>
+                <a href="calendar.html" class="footer-link">Calendar</a>
+                <a href="contact.html" class="footer-link">Contact</a>
+            </div>
+            <p class="copyright">&copy; 2025 Pediatric Advocacy Alliance. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile Menu Toggle
+            const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+            const nav = document.querySelector('nav');
+            
+            mobileMenuToggle.addEventListener('click', function() {
+                nav.classList.toggle('active');
+            });
+            
+            // Scroll Animations
+            function checkScroll() {
+                const elements = document.querySelectorAll('.category-card, .photo-card, .value-item');
+                
+                elements.forEach((element, index) => {
+                    if (isInViewport(element)) {
+                        setTimeout(() => {
+                            element.style.opacity = '1';
+                            element.style.transform = 'translateY(0)';
+                        }, index * 100);
+                    }
+                });
+            }
+
+            function isInViewport(element) {
+                const rect = element.getBoundingClientRect();
+                return (
+                    rect.top <= (window.innerHeight || document.documentElement.clientHeight) * 0.85 &&
+                    rect.bottom >= 0
+                );
+            }
+            
+            // Initial setup for animations
+            document.querySelectorAll('.category-card, .photo-card, .value-item').forEach(element => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(30px)';
+                element.style.transition = 'all 0.6s ease';
+            });
+            
+            // Enhanced scroll handler with navbar effects
+            function handleScroll() {
+                checkScroll();
+                
+                // Navbar scroll effect
+                const header = document.getElementById('main-header');
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            }
+            
+            // Check on scroll
+            window.addEventListener('scroll', handleScroll);
+            
+            // Initial check
+            handleScroll();
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Parallax effect for hero section
+            window.addEventListener('scroll', () => {
+                const scrolled = window.pageYOffset;
+                const heroSection = document.querySelector('.hero-section');
+                if (heroSection) {
+                    heroSection.style.transform = `translateY(${scrolled * 0.5}px)`;
+                }
+            });
+
+            // Add hover effects to category cards
+            document.querySelectorAll('.category-card').forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-8px) scale(1.02)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+
+            // Intersection Observer for fade-in animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe sections for animations
+            document.querySelectorAll('section').forEach(section => {
+                observer.observe(section);
+            });
+
+            // Pillar Tooltips
+            const pillars = document.querySelectorAll('.pillar');
+            pillars.forEach(pillar => {
+                pillar.addEventListener('click', () => {
+                    if (pillar.classList.contains('active')) {
+                        pillar.classList.remove('active');
+                    } else {
+                        // Remove active class from all pillars
+                        pillars.forEach(p => p.classList.remove('active'));
+                        // Add active class to clicked pillar
+                        pillar.classList.add('active');
+                    }
+                });
+            });
+
+            // Leaders Scrapbook
+            const leaderData = [
+                {
+                    name: 'Trinity Dallas',
+                    title: 'President',
+                    fact: 'Double majoring in Nursing and Business Management.'
+                },
+                {
+                    name: 'Harmony Perez',
+                    title: 'Vice President',
+                    fact: 'Experience in behavioral and molecular neuroscience research.'
+                },
+                {
+                    name: 'Myles Waters',
+                    title: 'Treasurer',
+                    fact: 'Double majoring in Computer Information Systems and Black World Studies.'
+                },
+                {
+                    name: 'Elsy Hernandez Lozano',
+                    title: 'Secretary',
+                    fact: 'Biology major with minors in Chemistry and Sociology of Health.'
+                },
+                {
+                    name: 'Daisy Tenemaza',
+                    title: 'Events Coordinator',
+                    fact: 'Double majoring in Biochemistry and Spanish.'
+                },
+                {
+                    name: 'Nataly Dominguez',
+                    title: 'Events Coordinator',
+                    fact: 'Nursing major with a passion for child health.'
+                },
+                {
+                    name: 'Samantha Acosta',
+                    title: 'Volunteer Coordinator',
+                    fact: 'Biochemistry major with experience as Patient Care Technician.'
+                },
+                {
+                    name: 'Elizabeth John',
+                    title: 'Volunteer Coordinator',
+                    fact: 'Biology major with minors in Chemistry and Health Communication.'
+                },
+                {
+                    name: 'Juliana Macias',
+                    title: 'Membership Engagement Chair',
+                    fact: 'Double majoring in Psychology and Social Work.'
+                },
+                {
+                    name: 'Lizbeth Lopez',
+                    title: 'Community Engagement Chair',
+                    fact: 'Junior Biochemistry Honors student on the Pre-Dental track.'
+                },
+                {
+                    name: 'Chloe Flores',
+                    title: 'Marketing & Communications',
+                    fact: 'Junior Nursing major bringing creativity, consistency, and energy to PAA.'
+                }
+            ];
+            
+            const leaderBook = document.getElementById('leaderBook');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            let currentPage = 0;
+            
+            // Create pages
+            leaderData.forEach((leader, index) => {
+                const page = document.createElement('div');
+                page.className = 'page';
+                page.style.zIndex = 100 - index;
+                page.style.transform = `rotateY(0deg)`;
+                
+                const pageContent = document.createElement('div');
+                pageContent.className = 'page-content';
+                
+                pageContent.innerHTML = `
+                    <div class="leader-polaroid">
+                        <div class="leader-photo"></div>
+                    </div>
+                    <div class="leader-name-container">
+                        <div class="leader-name" id="leaderName${index}">${leader.name}</div>
+                    </div>
+                    <div class="leader-title">${leader.title}</div>
+                    <div class="leader-fact-container">
+                        <div class="leader-fact">${leader.fact}</div>
+                    </div>
+                `;
+                
+                page.appendChild(pageContent);
+                leaderBook.appendChild(page);
+            });
+            
+            // Get all pages
+            const pages = document.querySelectorAll('.page');
+            
+            // Update book display
+            function updateBook() {
+                pages.forEach((page, index) => {
+                    if (index < currentPage) {
+                        // Pages before current are turned to the left
+                        page.style.transform = 'rotateY(-180deg)';
+                    } else if (index === currentPage) {
+                        // Current page is in the process of turning
+                        page.style.transform = 'rotateY(0deg)';
+                        page.style.zIndex = 100 - index;
+                        
+                        // Animate name with handwriting effect
+                        const nameElement = document.getElementById(`leaderName${index}`);
+                        if (nameElement) {
+                            nameElement.style.opacity = '0';
+                            setTimeout(() => {
+                                nameElement.style.transition = 'opacity 0.8s ease';
+                                nameElement.style.opacity = '1';
+                            }, 500);
+                        }
+                    } else {
+                        // Pages after current are flat
+                        page.style.transform = 'rotateY(0deg)';
+                        page.style.zIndex = 100 - index;
+                    }
+                });
+            }
+            
+            // Next button
+            nextBtn.addEventListener('click', () => {
+                if (currentPage < pages.length - 1) {
+                    currentPage++;
+                    updateBook();
+                }
+            });
+            
+            // Previous button
+            prevBtn.addEventListener('click', () => {
+                if (currentPage > 0) {
+                    currentPage--;
+                    updateBook();
+                }
+            });
+            
+            // Initialize book
+            updateBook();
+            
+            // Animate first leader name
+            const firstNameElement = document.getElementById('leaderName0');
+            if (firstNameElement) {
+                setTimeout(() => {
+                    firstNameElement.style.transition = 'opacity 0.8s ease';
+                    firstNameElement.style.opacity = '1';
+                }, 1000);
+            }
+        });
+
+        // Build Member Game Functions
+        let currentSelection = {
+            hair: '💇‍♀️',
+            outfit: '👚',
+            accessory: '🎀',
+            name: 'My PAA Member'
+        };
+
+        function openBuildMemberGame() {
+            document.getElementById('buildMemberModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeBuildMemberGame() {
+            document.getElementById('buildMemberModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function selectHair(hair) {
+            currentSelection.hair = hair;
+            document.getElementById('characterHair').textContent = hair;
+            
+            // Update button selection
+            document.querySelectorAll('.customization-section:nth-child(1) .option-btn').forEach(btn => {
+                btn.classList.remove('selected');
+            });
+            event.target.classList.add('selected');
+        }
+
+        function selectOutfit(outfit) {
+            currentSelection.outfit = outfit;
+            document.getElementById('characterOutfit').textContent = outfit;
+            
+            // Update button selection
+            document.querySelectorAll('.customization-section:nth-child(2) .option-btn').forEach(btn => {
+                btn.classList.remove('selected');
+            });
+            event.target.classList.add('selected');
+        }
+
+        function selectAccessory(accessory) {
+            currentSelection.accessory = accessory;
+            document.getElementById('characterAccessory').textContent = accessory;
+            
+            // Update button selection
+            document.querySelectorAll('.customization-section:nth-child(3) .option-btn').forEach(btn => {
+                btn.classList.remove('selected');
+            });
+            event.target.classList.add('selected');
+        }
+
+        function updateCharacterName() {
+            const nameInput = document.getElementById('memberNameInput');
+            const displayName = nameInput.value.trim() || 'My PAA Member';
+            currentSelection.name = displayName;
+            document.getElementById('characterNameDisplay').textContent = displayName;
+        }
+
+        function saveCharacter() {
+            // Create a fun save animation
+            const saveBtn = document.querySelector('.save-character-btn');
+            const originalText = saveBtn.innerHTML;
+            
+            saveBtn.innerHTML = '✨ Saved! ✨';
+            saveBtn.style.background = 'linear-gradient(135deg, #4CAF50, #45a049)';
+            
+            setTimeout(() => {
+                saveBtn.innerHTML = originalText;
+                saveBtn.style.background = 'linear-gradient(135deg, var(--hot-rose), var(--coral-pink))';
+                
+                // Show success message
+                alert(`🎉 Welcome to PAA, ${currentSelection.name}! Your member profile has been created. We can't wait to see you advocate for children's health and wellbeing!`);
+                
+                // Close modal after a moment
+                setTimeout(() => {
+                    closeBuildMemberGame();
+                }, 1000);
+            }, 2000);
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('buildMemberModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeBuildMemberGame();
+            }
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeBuildMemberGame();
+            }
+        });
+
+        // Add CSS for fade-in animation
+        const style = document.createElement('style');
+        style.textContent = `
+            section {
+                opacity: 0;
+                transform: translateY(30px);
+                transition: all 0.8s ease;
+            }
+            
+            section.fade-in {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            
+            .hero-section {
+                opacity: 1 !important;
+                transform: translateY(0) !important;
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
